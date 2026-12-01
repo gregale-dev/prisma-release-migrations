@@ -1,0 +1,4 @@
+hosting:
+  health: /ready
+release:
+  command: npm run migrate
